@@ -1,0 +1,226 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* �  Sphira Design System - Trust, Growth, Innovation */
+  
+  /* Core Colors - Sphira Palette */
+  --background: 248 250 252; /* #F8FAFC - Soft background */
+  --foreground: 30 41 59; /* #1E293B - Dark slate text */
+  
+  /* Cards & Surfaces */
+  --card: 255 255 255; /* #FFFFFF - Pure white cards */
+  --card-foreground: 30 41 59; /* Dark slate text */
+  --popover: 255 255 255; /* White popovers */
+  --popover-foreground: 30 41 59; /* Dark slate text */
+  
+  /* Primary - Deep Trust Blue (#0A3D62) */
+  --primary: 10 61 98; /* #0A3D62 - Deep Trust Blue */
+  --primary-foreground: 255 255 255; /* White text on blue */
+  --primary-hover: 37 99 235; /* #2563EB - Hover state */
+  
+  /* Secondary - Light Blue Tint */
+  --secondary: 241 245 249; /* #F1F5F9 - Very light blue background */
+  --secondary-foreground: 30 41 59; /* Dark text on light bg */
+  
+  /* Muted - Subtle Backgrounds */
+  --muted: 248 250 252; /* #F8FAFC - Soft background */
+  --muted-foreground: 100 116 139; /* #64748B - Slate gray for body text */
+  
+  /* Accent - Turquoise Innovation (#06B6D4) */
+  --accent: 6 182 212; /* #06B6D4 - Turquoise Innovation */
+  --accent-foreground: 255 255 255; /* White text */
+  
+  /* Success - Growth Green (#10B981) */
+  --success: 16 185 129; /* #10B981 - Growth Green */
+  --success-light: 52 211 153; /* #34D399 - Light variant */
+  --success-foreground: 255 255 255; /* White text */
+  
+  /* Warning - Gold Rewards (#F59E0B) */
+  --warning: 245 158 11; /* #F59E0B - Gold/Yellow Rewards */
+  --warning-foreground: 255 255 255; /* White text */
+  
+  /* Destructive - Clean Red */
+  --destructive: 239 68 68; /* #EF4444 - Red for errors */
+  --destructive-foreground: 255 255 255; /* White text on red */
+  
+  /* Borders & Inputs */
+  --border: 226 232 240; /* #E2E8F0 - Light slate border */
+  --input: 226 232 240; /* Light slate input borders */
+  --ring: 10 61 98; /* Deep Trust Blue focus ring */
+  
+  /* Border Radius */
+  --radius: 0.75rem;
+  
+  /* Chart Colors - Sphira Palette */
+  --chart-1: 10 61 98; /* Deep Trust Blue */
+  --chart-2: 16 185 129; /* Growth Green */
+  --chart-3: 6 182 212; /* Turquoise Innovation */
+  --chart-4: 245 158 11; /* Gold Rewards */
+  --chart-5: 139 92 246; /* Purple accent */
+  
+  /* Success States */
+  --success-bg: 236 253 245; /* #ECFDF5 - Light green background */
+  --success-text: 16 185 129; /* Growth Green text */
+  
+  /* Sidebar */
+  --sidebar: 255 255 255; /* White sidebar */
+  --sidebar-foreground: 30 41 59; /* Dark text */
+  --sidebar-primary: 10 61 98; /* Deep Trust Blue */
+  --sidebar-primary-foreground: 255 255 255; /* White text */
+  --sidebar-accent: 248 250 252; /* Soft background */
+  --sidebar-accent-foreground: 30 41 59; /* Dark text */
+  --sidebar-border: 226 232 240; /* Light border */
+  --sidebar-ring: 10 61 98; /* Deep Trust Blue focus */
+}
+
+.dark {
+  /* Dark Mode - Maintain Groww's Clean Feel */
+  --background: 15 23 42; /* #0F172A - Dark slate */
+  --foreground: 248 250 252; /* #F8FAFC - Light text */
+  
+  --card: 30 41 59; /* #1E293B - Dark card */
+  --card-foreground: 248 250 252; /* Light text */
+  --popover: 30 41 59; /* Dark popover */
+  --popover-foreground: 248 250 252; /* Light text */
+  
+  --primary: 0 211 130; /* Keep Groww green */
+  --primary-foreground: 255 255 255; /* White text */
+  --primary-hover: 0 189 116; /* Darker on hover */
+  
+  --secondary: 30 41 59; /* Dark secondary */
+  --secondary-foreground: 248 250 252; /* Light text */
+  
+  --muted: 30 41 59; /* Dark muted */
+  --muted-foreground: 148 163 184; /* #94A3B8 - Lighter gray */
+  
+  --accent: 0 211 130; /* Groww green */
+  --accent-foreground: 255 255 255; /* White text */
+  
+  --destructive: 239 68 68; /* Red */
+  --destructive-foreground: 255 255 255; /* White text */
+  
+  --border: 51 65 85; /* #334155 - Darker border */
+  --input: 51 65 85; /* Darker input border */
+  --ring: 0 211 130; /* Groww green focus */
+  
+  --trust: 10 61 98; /* Deep navy */
+  --trust-accent: 6 182 212; /* Turquoise */
+  
+  --chart-1: 0 211 130; /* Groww green */
+  --chart-2: 6 182 212; /* Turquoise */
+  --chart-3: 99 102 241; /* Indigo */
+  --chart-4: 245 158 11; /* Amber */
+  --chart-5: 236 72 153; /* Pink */
+  
+  --success-bg: 6 78 59; /* #064E3B - Dark green bg */
+  --success-text: 0 211 130; /* Groww green text */
+  
+  --sidebar: 30 41 59; /* Dark sidebar */
+  --sidebar-foreground: 248 250 252; /* Light text */
+  --sidebar-primary: 0 211 130; /* Groww green */
+  --sidebar-primary-foreground: 255 255 255; /* White text */
+  --sidebar-accent: 51 65 85; /* Dark accent */
+  --sidebar-accent-foreground: 248 250 252; /* Light text */
+  --sidebar-border: 51 65 85; /* Dark border */
+  --sidebar-ring: 0 211 130; /* Groww green focus */
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* 🎨 Groww-Inspired Utilities */
+@layer utilities {
+  /* Groww Green Button */
+  .btn-groww {
+    @apply bg-[rgb(var(--primary))] text-white font-semibold px-6 py-3 rounded-xl;
+    @apply hover:bg-[rgb(var(--primary-hover))] transition-all duration-200;
+    @apply shadow-sm hover:shadow-md;
+  }
+  
+  /* Success Card (like Groww's SIP execution cards) */
+  .card-success {
+    @apply bg-[rgb(var(--success-bg))] border border-[rgb(var(--primary))]/20;
+    @apply rounded-xl p-4;
+  }
+  
+  /* Clean Shadow (minimal like Groww) */
+  .shadow-groww {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.05);
+  }
+  
+  .shadow-groww-lg {
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  }
+  
+  /* Trust Badge (Navy + Turquoise) */
+  .badge-trust {
+    @apply bg-[rgb(var(--trust))] text-[rgb(var(--trust-accent))];
+    @apply px-3 py-1 rounded-full text-sm font-medium;
+  }
+}
+
+/* Dialog Overlay - Solid backdrop */
+@layer components {
+  [data-radix-dialog-overlay] {
+    background-color: rgba(0, 0, 0, 0.75) !important;
+    backdrop-filter: blur(4px);
+  }
+}
